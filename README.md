@@ -154,7 +154,7 @@ pytest -q
 - the export (headers equal the schema, keys unique, the committed `powerbi/data` equals a fresh export);
 - the TMDL and DAX parsers and `validate-pbip`, both on the committed project and on copies broken on purpose: a measure pointing at a missing column, a deleted or extra measure, a renamed CSV column, a duplicated key, a mistyped value, a visual bound to a missing column and a bad model path.
 
-CI runs `ruff check`, `ruff format --check` and `pytest` on Python 3.12 and 3.13.
+Run `ruff check`, `ruff format --check` and `pytest` before committing; the suite targets Python 3.12 and 3.13.
 
 ## Project layout
 
@@ -179,7 +179,6 @@ powerbi/
   PromiseDrift.Report/          definition.pbir, report.json (Scorecard, OTIF Bridge, Supplier Drill)
   data/                         exported star-schema CSVs
 tests/
-.github/workflows/ci.yml
 ```
 
 ## License
